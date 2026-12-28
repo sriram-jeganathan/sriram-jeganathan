@@ -1,61 +1,38 @@
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:15142F,50:40378A,100:087E8B&height=220&section=header&text=Sriram%20Jeganathan&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Software%20Developer&descSize=17&descAlignY=58" alt="Sriram Jeganathan" />
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sriram-jeganathan)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/xsZFumjnFy/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sriram-jeganathan-5266a7369/)
-
+  <img src="./profile-banner.svg" alt="Sriram Jeganathan | Software Engineering" width="100%" />
+  <br />
+  <a href="https://www.linkedin.com/in/sriram-jeganathan-5266a7369/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/xsZFumjnFy/"><img src="https://img.shields.io/badge/LeetCode-20232A?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+  <a href="https://github.com/sriram-jeganathan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </div>
 
-## 👋 About me
+## About me
 
-I'm a Computer Science and Engineering student at **Chennai Institute of Technology**. I build software around backend systems, databases and applied AI, and solve DSA problems in C++.
+Computer Science student at **Chennai Institute of Technology**, building software across backend systems, applied AI and developer tools. I enjoy solving DSA problems and turning research ideas into working systems.
 
-- 🔭 Exploring Java, Spring Boot and retrieval augmented generation
-- 🌱 Working on algorithms, software testing and system design
-- ⚙️ Interested in reliable applications and data intensive systems
+### Internship
 
-## 🚀 Featured projects
+**Intern · Brakes India**  
+Working on authentication and gate management features.
 
-### 🧪 Automated Unit Test Generation · Gen AI PBL
+## Featured projects
 
-An LLM based approach to generate unit tests and identify untested code paths, using Defects4J as the benchmark.
+| Project | Focus |
+| --- | --- |
+| **Automated Unit Test Generation · Gen AI PBL** | Uses code LLMs to generate unit tests and identify untested paths on Defects4J. |
+| **Banking Ledger Tamper Detection** | Compares hash chaining, database triggers and Hyperledger Fabric for detecting transaction tampering. |
+| **Smart Invoice & Vendor Management** | A Qt and SQLite desktop app for vendor records, invoices and PDF exports. |
 
-**Code LLMs** · **Software Testing** · **Defects4J**
-
-### 🔐 Banking Ledger Tamper Detection
-
-A comparative study of hash chaining, PostgreSQL triggers and Hyperledger Fabric for detecting changes in banking transaction ledgers.
-
-**Java** · **Spring Boot** · **PostgreSQL** · **Hyperledger Fabric**
-
-### 🧾 Smart Invoice & Vendor Management
-
-A desktop invoicing application with vendor management, invoice history and PDF export.
-
-**Qt** · **C++** · **SQLite**
-
-[Explore my projects](https://github.com/sriram-jeganathan/Projects) · [DSA practice](https://github.com/sriram-jeganathan/DSA)
-
-## 🛠️ Tech stack
+## Tech stack
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=cpp,java,python,js,html,css&theme=dark" alt="Languages" />
-<br />
-<img src="https://skillicons.dev/icons?i=spring,postgres,mongodb,sqlite,git,github,linux,vscode&theme=dark" alt="Frameworks, databases and tools" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,html,css,react,nodejs,express,spring,postgres,mongodb,git,github,linux,vscode&perline=8" alt="Languages and development tools" />
 </div>
 
-## 📊 GitHub stats
+## GitHub activity
 
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sriram-jeganathan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9F9BFF&text_color=C9D1D9&icon_color=5EEAD4" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sriram-jeganathan&layout=compact&hide_border=true&bg_color=0D1117&title_color=9F9BFF&text_color=C9D1D9" alt="Most used languages in public repositories" />
+  <img src="./profile-metrics.svg" alt="Public repository statistics and language distribution" width="100%" />
+  <br />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="Contribution skyline" width="100%" />
 </div>
-
-## 🌆 Contribution skyline
-
-<div align="center">
-<img width="100%" src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D GitHub contribution skyline" />
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:087E8B,50:40378A,100:15142F&height=100&section=footer" alt="" />
